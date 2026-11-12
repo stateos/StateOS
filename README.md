@@ -2,12 +2,13 @@
   [![](https://img.shields.io/github/license/stateos/StateOS.svg?style=flat-square&logo)](https://opensource.org/licenses/MIT)
   [![](https://img.shields.io/github/release/stateos/StateOS.svg?style=flat-square&logo)](https://github.com/stateos/StateOS/releases)
   [![](https://github.com/stateos/StateOS/actions/workflows/test.yml/badge.svg)](https://github.com/stateos/StateOS/actions/workflows/test.yml)
+  [![](https://github.com/stateos/StateOS/actions/workflows/docs.yml/badge.svg)](https://stateos.github.io/StateOS/)
 
 StateOS is free, extremely simple and very fast real-time operating system (RTOS) designed for deeply embedded applications.
 
 ### Targets
 
-ARM Cortex-M, STM8, x86 / x86_64 (PC: Windows, Linux; cooperative mode only, for testing purposes).
+ARM Cortex-M, STM8, x86_64 (PC: Windows, Linux; for testing purposes; preemptive mode: Linux, Windows 11).
 
 ### Inspiration
 
@@ -15,7 +16,7 @@ StateOS was inspired by the concept of a state machine. Procedure executed by th
 
 ### Documentation
 
-All documentation is contained within source files, in particular header files.
+The API is documented in the header files, the documentation generated with doxygen is available on [GitHub Pages](https://stateos.github.io/StateOS/).
 
 ### Gettin started
 
@@ -50,7 +51,7 @@ Building an application for a specific compiler is realised using the appropriat
 - cmsis-rtos2 api
 - c++ wrapper
 - support for std::thread
-- all documentation is contained within source files, in particular header files
+- [API documentation](https://stateos.github.io/StateOS/) generated with doxygen from the header files
 - examples and templates are in separate repositories on [GitHub](https://github.com/stateos)
 - archival releases on [sourceforge](https://sourceforge.net/projects/stateos)
 
