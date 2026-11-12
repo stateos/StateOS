@@ -17,6 +17,7 @@ StateOS was inspired by the concept of a state machine. Procedure executed by th
 ### Documentation
 
 The API is documented in the header files, the documentation generated with doxygen is available on [GitHub Pages](https://stateos.github.io/StateOS/).
+How to port the system to another processor, compiler or device is described in [Porting StateOS](https://stateos.github.io/StateOS/porting.html).
 
 ### Gettin started
 
