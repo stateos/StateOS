@@ -63,8 +63,6 @@ the supported boards are in `common/stateos/make` and `common/stateos/cmake`.
 - job queues
 - timers (one-shot, periodic)
 - hierarchical state machine
-- cmsis-rtos api
-- cmsis-rtos2 api
 - c++ wrapper
 - support for std::thread
 - [API documentation](https://stateos.github.io/StateOS/) generated with doxygen from the header files
