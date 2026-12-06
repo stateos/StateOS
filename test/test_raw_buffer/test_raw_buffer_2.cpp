@@ -10,7 +10,7 @@ static void proc3()
 {
 	int result;
 	unsigned value;
-	unsigned read = SIZE;
+	size_t read = SIZE;
 
 	result = raw_wait(raw3, &value, SIZE, &read); ASSERT_success(result);
 	                                              ASSERT(read == SIZE);
@@ -23,7 +23,7 @@ static void proc2()
 {
 	int result;
 	unsigned value;
-	unsigned read = SIZE;
+	size_t read = SIZE;
 	                                              ASSERT_dead(tsk3);
 	         tsk_startFrom(tsk3, proc3);          ASSERT_ready(tsk3);
 	result = raw_wait(raw2, &value, SIZE, &read); ASSERT_success(result);
@@ -42,7 +42,7 @@ static void proc1()
 {
 	int result;
 	unsigned value;
-	unsigned read = SIZE;
+	size_t read = SIZE;
 	                                              ASSERT_dead(tsk2);
 	         tsk_startFrom(tsk2, proc2);          ASSERT_ready(tsk2);
 	result = raw_wait(raw1, &value, SIZE, &read); ASSERT_success(result);
@@ -61,7 +61,7 @@ static void proc0()
 {
 	int result;
 	unsigned value;
-	unsigned read = SIZE;
+	size_t read = SIZE;
 	                                              ASSERT_dead(tsk1);
 	         tsk_startFrom(tsk1, proc1);          ASSERT_ready(tsk1);
 	result = raw_wait(&raw0, &value, SIZE, &read);ASSERT_success(result);
