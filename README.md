@@ -81,6 +81,11 @@ the supported boards are in `common/stateos/make` and `common/stateos/cmake`.
 - thread local storage (thread_local)
 - and more ...
 
+The C++ thread support library is available with GCC (libstdc++), through the emulation in `common/stateos/stdc++`.
+Atomic read-modify-write operations (`std::atomic`, `std::atomic_flag`) and the classes that use them (futures, `std::jthread`, `std::stop_token`, `std::stop_callback`)
+need the atomic instructions of the target core or the `__atomic_*` functions of the toolchain:
+the Arm GNU Toolchain has no `__atomic_*` functions for Cortex-M0/M0+ (armv6-m), so they do not link there.
+
 ### Targets
 
 - ARM Cortex-M0(+), M3, M4(F), M7: compilers armcc, clang, csmcc, gnucc, iarcc
